@@ -1,0 +1,191 @@
+/* ======= General Reset ======= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+  }
+  
+  body {
+    display: flex;
+    min-height: 100vh;
+    background-color: #f8f9fa;
+    color: #333;
+  }
+  
+  /* ======= Sidebar ======= */
+  .sidebar {
+    width: 250px;
+    background-color: #222;
+    color: #fff;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .sidebar h2 {
+    font-size: 1.8rem;
+    margin-bottom: 30px;
+    color: #ffcc00;
+  }
+  
+  .sidebar ul {
+    list-style: none;
+    width: 100%;
+  }
+  
+  .sidebar ul li {
+    width: 100%;
+    margin: 15px 0;
+  }
+  
+  .sidebar ul li a {
+    display: block;
+    color: #ddd;
+    text-decoration: none;
+    font-size: 1.1rem;
+    padding: 10px 15px;
+    border-radius: 6px;
+    transition: 0.3s ease;
+  }
+  
+  .sidebar ul li a:hover,
+  .sidebar ul li a.active {
+    background-color: #ffcc00;
+    color: #222;
+  }
+  
+  /* ======= Main Content ======= */
+  .main-content {
+    flex: 1;
+    padding: 40px 60px;
+  }
+  
+  .main-content h1 {
+    font-size: 2.2rem;
+    color: #222;
+    margin-bottom: 25px;
+    border-bottom: 3px solid #ffcc00;
+    display: inline-block;
+    padding-bottom: 8px;
+  }
+  
+  /* ======= Portfolio / Project Cards ======= */
+  .projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+  }
+  
+  .project-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: 0.3s ease;
+  }
+  
+  .project-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+  }
+  
+  .project-card h2 {
+    color: #333;
+    margin-bottom: 10px;
+  }
+  
+  .project-card p {
+    margin-bottom: 8px;
+    line-height: 1.6;
+  }
+  
+  /* ======= Skills Page ======= */
+  .skills-list {
+    list-style-type: square;
+    margin-left: 20px;
+    line-height: 1.8;
+  }
+  
+  /* ======= Contact Form ======= */
+  .contact-form {
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .contact-form label {
+    font-weight: 600;
+  }
+  
+  .contact-form input,
+  .contact-form textarea {
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+    width: 100%;
+  }
+  
+  .contact-form textarea {
+    height: 120px;
+    resize: none;
+  }
+  
+  .contact-form button {
+    padding: 12px;
+    border: none;
+    background-color: #ffcc00;
+    color: #222;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .contact-form button:hover {
+    background-color: #ffdb4d;
+  }
+  
+  /* ======= Footer ======= */
+  footer {
+    width: 100%;
+    text-align: center;
+    padding: 15px;
+    background-color: #222;
+    color: #ddd;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    font-size: 0.9rem;
+  }
+  
+  /* ======= Responsive ======= */
+  @media (max-width: 768px) {
+    body {
+      flex-direction: column;
+    }
+  
+    .sidebar {
+      width: 100%;
+      flex-direction: row;
+      justify-content: space-around;
+      padding: 15px;
+    }
+  
+    .sidebar h2 {
+      display: none;
+    }
+  
+    .main-content {
+      padding: 20px;
+    }
+  
+    footer {
+      position: relative;
+    }
+  }
+  
